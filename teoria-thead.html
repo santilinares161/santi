@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La etiqueta HTML thead</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fc;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #5368b5;
+            text-align: center;
+            border-bottom: 2px solid #a5b4e8;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #8463ad;
+            border-bottom: 1px solid #d5c6e8;
+            padding-bottom: 5px;
+        }
+
+        p {
+            text-align: justify;
+        }
+
+        ul {
+            background-color: #eaf0fa;
+            padding: 20px 20px 20px 40px;
+            border-radius: 6px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        li::marker {
+            color: #8463ad;
+        }
+
+        .ejemplo {
+            background-color: #eaf0fa;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        pre {
+            color: #444;
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+        }
+
+        th {
+            background-color: #a5b4e8;
+            color: white;
+        }
+
+        td {
+            background-color: #f0ebf8;
+        }
+
+        th, td {
+            border: 1px solid #d5c6e8;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .conclusion {
+            background-color: #f0ebf8;
+            padding: 12px 18px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>La etiqueta HTML &lt;thead&gt;</h1>
+
+    <h2>Teoría</h2>
+
+    <p>
+        La etiqueta <b>&lt;thead&gt;</b> (table head) se utiliza
+        en HTML para agrupar las filas que contienen los
+        encabezados de una tabla. Su función es identificar
+        la parte superior de la tabla y organizar sus títulos.
+    </p>
+
+    <p>
+        Se encuentra dentro de la etiqueta <b>&lt;table&gt;</b>
+        y normalmente contiene filas creadas con <b>&lt;tr&gt;</b>
+        y celdas de encabezado mediante <b>&lt;th&gt;</b>.
+        Se utiliza junto con <b>&lt;tbody&gt;</b> y
+        <b>&lt;tfoot&gt;</b> para organizar la tabla.
+    </p>
+
+    <h2>Características principales</h2>
+
+    <ul>
+        <li>Agrupa los encabezados de una tabla.</li>
+        <li>Se utiliza dentro de la etiqueta &lt;table&gt;.</li>
+        <li>Contiene filas mediante la etiqueta &lt;tr&gt;.</li>
+        <li>Normalmente utiliza celdas &lt;th&gt;.</li>
+        <li>Se coloca antes de &lt;tbody&gt;.</li>
+        <li>Ayuda a organizar y comprender mejor las tablas.</li>
+    </ul>
+
+    <h2>Ejemplo</h2>
+
+    <p>
+        En este ejemplo, utilizamos &lt;thead&gt; para agrupar
+        los encabezados de una tabla de alumnos:
+    </p>
+
+    <div class="ejemplo">
+<pre>
+&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Nombre&lt;/th&gt;
+            &lt;th&gt;Edad&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Ana&lt;/td&gt;
+            &lt;td&gt;18&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Luis&lt;/td&gt;
+            &lt;td&gt;20&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+</pre>
+    </div>
+
+    <p><b>Así se vería la tabla:</b></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Edad</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ana</td>
+                <td>18</td>
+            </tr>
+            <tr>
+                <td>Luis</td>
+                <td>20</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Conclusión</h2>
+
+    <div class="conclusion">
+        <p>
+            En conclusión, la etiqueta &lt;thead&gt; permite
+            agrupar y organizar los encabezados de una tabla
+            HTML, haciendo que la información sea más clara
+            y fácil de entender.
+        </p>
+    </div>
+
+</body>
+</html>

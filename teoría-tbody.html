@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La etiqueta HTML tbody</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fc;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #5368b5;
+            text-align: center;
+            border-bottom: 2px solid #a5b4e8;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #8463ad;
+            border-bottom: 1px solid #d5c6e8;
+            padding-bottom: 5px;
+        }
+
+        p { text-align: justify; }
+
+        ul {
+            background-color: #eaf0fa;
+            padding: 20px 20px 20px 40px;
+            border-radius: 6px;
+        }
+
+        li { margin-bottom: 6px; }
+        li::marker { color: #8463ad; }
+
+        .ejemplo {
+            background-color: #eaf0fa;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        pre {
+            color: #444;
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+        }
+
+        th {
+            background-color: #a5b4e8;
+            color: white;
+        }
+
+        td {
+            background-color: #f0ebf8;
+        }
+
+        th, td {
+            border: 1px solid #d5c6e8;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .conclusion {
+            background-color: #f0ebf8;
+            padding: 12px 18px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>La etiqueta HTML &lt;tbody&gt;</h1>
+
+    <h2>Teoría</h2>
+
+    <p>
+        La etiqueta <b>&lt;tbody&gt;</b> (table body) se utiliza
+        en HTML para agrupar las filas que contienen los datos
+        principales de una tabla. Sirve para organizar la
+        información y separarla de los encabezados y del pie.
+    </p>
+
+    <p>
+        Se encuentra dentro de <b>&lt;table&gt;</b> y contiene
+        filas creadas con <b>&lt;tr&gt;</b> y celdas con
+        <b>&lt;td&gt;</b>. Se utiliza junto con
+        <b>&lt;thead&gt;</b> y <b>&lt;tfoot&gt;</b>.
+    </p>
+
+    <h2>Características principales</h2>
+
+    <ul>
+        <li>Agrupa las filas con los datos principales.</li>
+        <li>Se utiliza dentro de la etiqueta &lt;table&gt;.</li>
+        <li>Contiene filas mediante &lt;tr&gt;.</li>
+        <li>Permite incluir datos con &lt;td&gt;.</li>
+        <li>Se combina con &lt;thead&gt; y &lt;tfoot&gt;.</li>
+        <li>Facilita la organización de las tablas.</li>
+    </ul>
+
+    <h2>Ejemplo</h2>
+
+    <p>
+        En este ejemplo, utilizamos &lt;tbody&gt; para agrupar
+        los productos de una tienda:
+    </p>
+
+    <div class="ejemplo">
+<pre>
+&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Producto&lt;/th&gt;
+            &lt;th&gt;Precio&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Mochila&lt;/td&gt;
+            &lt;td&gt;25 €&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Cuaderno&lt;/td&gt;
+            &lt;td&gt;3 €&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+</pre>
+    </div>
+
+    <p><b>Así se vería la tabla:</b></p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Producto</th>
+                <th>Precio</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Mochila</td>
+                <td>25 €</td>
+            </tr>
+            <tr>
+                <td>Cuaderno</td>
+                <td>3 €</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Conclusión</h2>
+
+    <div class="conclusion">
+        <p>
+            En conclusión, la etiqueta &lt;tbody&gt; permite
+            organizar los datos principales de una tabla HTML,
+            haciendo que su estructura sea más clara y ordenada.
+        </p>
+    </div>
+
+</body>
+</html>

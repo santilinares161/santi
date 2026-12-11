@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>La etiqueta HTML th</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6fc;
+            color: #333;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        h1 {
+            color: #5368b5;
+            text-align: center;
+            border-bottom: 2px solid #a5b4e8;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: #8463ad;
+            border-bottom: 1px solid #d5c6e8;
+            padding-bottom: 5px;
+        }
+
+        p { text-align: justify; }
+
+        ul {
+            background-color: #eaf0fa;
+            padding: 20px 20px 20px 40px;
+            border-radius: 6px;
+        }
+
+        li { margin-bottom: 6px; }
+        li::marker { color: #8463ad; }
+
+        .ejemplo {
+            background-color: #eaf0fa;
+            padding: 15px;
+            border-radius: 6px;
+            overflow-x: auto;
+        }
+
+        pre {
+            color: #444;
+            font-size: 14px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            background-color: white;
+        }
+
+        th {
+            background-color: #a5b4e8;
+            color: white;
+        }
+
+        td {
+            background-color: #f0ebf8;
+        }
+
+        th, td {
+            border: 1px solid #d5c6e8;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .conclusion {
+            background-color: #f0ebf8;
+            padding: 12px 18px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>La etiqueta HTML &lt;th&gt;</h1>
+
+    <h2>Teoría</h2>
+
+    <p>
+        La etiqueta <b>&lt;th&gt;</b> (table header) se utiliza
+        en HTML para crear las celdas que contienen los
+        encabezados de una tabla. Sirve para indicar qué
+        información aparece en cada columna o fila.
+    </p>
+
+    <p>
+        Se utiliza dentro de una fila <b>&lt;tr&gt;</b>.
+        Por defecto, los navegadores muestran su contenido
+        en negrita y centrado.
+    </p>
+
+    <h2>Características principales</h2>
+
+    <ul>
+        <li>Crea los encabezados de una tabla.</li>
+        <li>Se escribe dentro de la etiqueta &lt;tr&gt;.</li>
+        <li>Puede indicar encabezados de columnas o filas.</li>
+        <li>Por defecto, aparece en negrita y centrado.</li>
+        <li>Se puede utilizar junto con &lt;thead&gt;.</li>
+        <li>Ayuda a comprender mejor los datos de la tabla.</li>
+    </ul>
+
+    <h2>Ejemplo</h2>
+
+    <p>
+        En este ejemplo, utilizamos &lt;th&gt; para indicar
+        los encabezados de una tabla de calificaciones:
+    </p>
+
+    <div class="ejemplo">
+<pre>
+&lt;table&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Asignatura&lt;/th&gt;
+        &lt;th&gt;Nota&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Matemáticas&lt;/td&gt;
+        &lt;td&gt;8&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Historia&lt;/td&gt;
+        &lt;td&gt;9&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+</pre>
+    </div>
+
+    <p><b>Así se vería la tabla:</b></p>
+
+    <table>
+        <tr>
+            <th>Asignatura</th>
+            <th>Nota</th>
+        </tr>
+        <tr>
+            <td>Matemáticas</td>
+            <td>8</td>
+        </tr>
+        <tr>
+            <td>Historia</td>
+            <td>9</td>
+        </tr>
+    </table>
+
+    <h2>Conclusión</h2>
+
+    <div class="conclusion">
+        <p>
+            En conclusión, la etiqueta &lt;th&gt; permite
+            crear los encabezados de una tabla HTML,
+            ayudando a identificar y organizar la información
+            de forma clara y sencilla.
+        </p>
+    </div>
+
+</body>
+</html>
